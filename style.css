@@ -102,7 +102,11 @@ body {
     background-size: cover;       /* Растягивает фото под размер экрана */
     background-position: center;
 }
-
+@media (max-width: 768px) {
+    .hero {
+        background-attachment: scroll; /* Отключаем фиксацию, которая ломает отображение */
+    }
+}
 .hero-content h1 {
     font-size: 4rem;
     margin-bottom: 1rem;
@@ -377,7 +381,7 @@ body {
     .map-container {
         height: 300px;
     }
-    h2 { font-size: 1.9rem !important; margin-bottom: 20px; }
+    h2 { font-size: 1.8rem !important; margin-bottom: 20px; }
 }
 
 
@@ -504,4 +508,5 @@ footer {
         display: flex;
         flex-direction: column;
     }
+
 }
